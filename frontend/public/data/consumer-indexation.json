@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "overloadedDays": 15,
+    "loadingPercentage": 5192.9,
+    "currentUnbalancePercent": 18.26,
+    "faa": 1276.0,
+    "lossOfLife": "3 months, 1 day",
+    "consumers": 224
+  },
+  "suggestions": [
+    { "id": "1", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "2", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "3", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "4", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "5", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "6", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "7", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "8", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "9", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "10", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "11", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" },
+    { "id": "12", "clusterTag": "6.29337", "identifier": "MH128363201", "sourceDtr": "12192103", "targetDtr": "12192103" }
+  ]
+}

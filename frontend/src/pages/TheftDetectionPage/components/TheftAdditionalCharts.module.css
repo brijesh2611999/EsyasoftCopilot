@@ -1,0 +1,61 @@
+/* Tooltips */
+.barTooltip {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.barTooltipLabel {
+  margin-bottom: 4px;
+}
+
+.pieTooltip {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Chart Containers */
+.chartContainer {
+  height: 250px;
+  width: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+
+.chartContainerLarge {
+  height: 300px;
+  width: 85%;
+  min-height: 0;
+  min-width: 0;
+}
+
+.pieChartBox {
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Legend Items */
+.legendBox {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.legendBoxSmall {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}

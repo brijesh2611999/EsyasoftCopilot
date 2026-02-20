@@ -1,0 +1,90 @@
+/* Chat Input Styles */
+.inputContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  background-color: var(--app-surface);
+  border: 1px solid rgba(132, 204, 22, 0.4);
+  position: relative;
+  transition: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Animated border for loading state - Moving gradient around border */
+@keyframes borderMove {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 200% 0%;
+  }
+}
+
+.inputContainerLoading {
+  position: relative;
+  border: 3px solid transparent;
+  background: 
+    linear-gradient(var(--app-surface), var(--app-surface)) padding-box,
+    linear-gradient(
+      90deg,
+      transparent 0%,
+      transparent 30%,
+      rgba(132, 204, 22, 0.8) 40%,
+      rgba(132, 204, 22, 1) 50%,
+      rgba(132, 204, 22, 0.8) 60%,
+      transparent 70%,
+      transparent 100%
+    ) border-box;
+  background-size: 200% 100%;
+  animation: borderMove 2s linear infinite;
+}
+
+.fileAttachment {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--app-surface-hover);
+  border-radius: 8px;
+  border: 1px solid var(--app-border);
+  width: fit-content;
+}
+
+.fileAttachmentInner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.textareaWrapper {
+  flex: 1;
+  display: flex;
+}
+
+.suggestionBox {
+  border-top: 1px solid var(--app-border);
+  padding-top: 12px;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 140px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: transparent;
+}
+
+.suggestionItem:hover {
+  background-color: var(--app-surface-hover);
+}

@@ -1,0 +1,40 @@
+{
+  "stats": {
+    "overloadedCount": 40,
+    "overloadedPercent": 25,
+    "normalCount": 120,
+    "normalPercent": 75
+  },
+  "riskDistribution": [
+    { "name": "Low Risk", "value": 32, "color": "#4caf50" },
+    { "name": "Medium Risk", "value": 45, "color": "#ffc107" },
+    { "name": "High Risk", "value": 23, "color": "#f44336" }
+  ],
+  "alerts": [
+    { "severity": "Critical", "count": 16255, "color": "#ffebee" },
+    { "severity": "Major", "count": 1255, "color": "#fff8e1" },
+    { "severity": "Minor", "count": 155, "color": "#e8f5e9" },
+    { "severity": "Warning", "count": 1025, "color": "#fff3e0" }
+  ],
+  "activeAlerts": 6504,
+  "agingAssets": [
+    { "id": "FAA-102832", "serialNumber": "126121839", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102833", "serialNumber": "126121840", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102834", "serialNumber": "126121841", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102835", "serialNumber": "126121842", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102836", "serialNumber": "126121843", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102837", "serialNumber": "126121844", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102838", "serialNumber": "126121845", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102839", "serialNumber": "126121846", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102840", "serialNumber": "126121847", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102841", "serialNumber": "126121848", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102842", "serialNumber": "126121849", "agingLost": "1 month, 21 days lost" },
+    { "id": "FAA-102843", "serialNumber": "126121850", "agingLost": "1 month, 21 days lost" }
+  ],
+  "mapLocations": [
+    { "id": "DTR-001", "position": { "lat": 28.6139, "lng": 77.209 }, "label": "DTR-001" },
+    { "id": "DTR-002", "position": { "lat": 28.6239, "lng": 77.219 }, "label": "DTR-002" },
+    { "id": "DTR-003", "position": { "lat": 28.6039, "lng": 77.229 }, "label": "DTR-003" },
+    { "id": "DTR-004", "position": { "lat": 28.6339, "lng": 77.239 }, "label": "DTR-004" }
+  ]
+}

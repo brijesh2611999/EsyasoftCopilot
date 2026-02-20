@@ -1,0 +1,21 @@
+.heroContainer {
+    flex-direction: column;
+}
+
+.heroContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.highlightText {
+    color: #65a30d; /* Fallback */
+    color: var(--app-accent-tertiary, #65a30d);
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 0.9; transform: scale(1.1); }
+}

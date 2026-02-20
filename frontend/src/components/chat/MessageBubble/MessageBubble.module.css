@@ -1,0 +1,74 @@
+/* Message Bubble Container */
+.messageBubble {
+  display: flex;
+  gap: 12px;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+
+/* Avatar Circle */
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Content Container */
+.contentWrapper {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Message Content Box */
+.messageContent {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Title Styles */
+.messageTitle {
+  font-weight: 600;
+}
+
+/* Data Visualization Container */
+.dataContainer {
+  background-color: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+/* Code Block */
+.codeBlock {
+  background-color: #1e1e1e;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 12px 0;
+  white-space: pre-wrap;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+}
+
+/* Text Content */
+.textContent {
+  white-space: pre-wrap;
+}
+
+/* Copy Button Container */
+.copyButtonWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+/* Follow-up Question Item */
+.followUpItem {
+  cursor: pointer;
+}

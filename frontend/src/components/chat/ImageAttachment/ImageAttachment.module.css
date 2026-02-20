@@ -1,0 +1,53 @@
+.imageAttachment {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  max-width: 300px;
+}
+
+.imageAttachment:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.imageOverlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 8px;
+}
+
+.uploadingCard {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f8fafc;
+  max-width: 250px;
+}
+
+.errorCard {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+  max-width: 250px;
+}
+
+.placeholderCard {
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 120px;
+}

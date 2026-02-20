@@ -1,0 +1,28 @@
+export interface DefaulterStats {
+    predictedDefaulters: number;
+    predictedDefaultersTrend: number;
+    arrearsAtRisk: number;
+    arrearsAtRiskTrend: number;
+    actionsDueToday: number;
+    actionsDueTodayTrend: number;
+}
+
+export interface DefaulterPredictionTrendData {
+    labels: string[];
+    actual: number[];
+    predicted: number[];
+}
+
+export interface RiskBandDistributionData {
+    labels: string[];
+    data: number[];
+    colors: string[];
+}
+
+export interface DefaulterDashboardData {
+    stats: DefaulterStats;
+    charts: {
+        defaulterPredictionTrend: DefaulterPredictionTrendData;
+        riskBandDistribution: RiskBandDistributionData;
+    };
+}

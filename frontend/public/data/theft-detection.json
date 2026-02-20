@@ -1,0 +1,44 @@
+{
+  "stats": {
+    "suspectedCases": 400000,
+    "casesWithoutTheft": 600,
+    "casesWithTheft": 20000,
+    "theftRate": 600,
+    "totalAmount": 400000,
+    "highestAmount": 20000,
+    "pendingCases": 25,
+    "pendingPanchnama": 25
+  },
+  "charts": {
+    "theftByCaseType": {
+      "labels": ["Confirmed Theft", "No Theft"],
+      "data": [90, 10]
+    },
+    "caseStatusDistribution": {
+      "labels": ["Open", "Closed"],
+      "data": [85, 15]
+    },
+    "caseCheckedVsConfirmed": {
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+      "consumption": [20, 30, 40, 35, 25, 30],
+      "consumerCount": [5, 10, 15, 12, 8, 10]
+    },
+    "casesByDivision": {
+      "labels": ["Zone A", "Zone B", "Zone C", "Zone D"],
+      "consumption": [40, 30, 20, 10],
+      "consumerCount": [20, 15, 10, 5]
+    },
+    "assessedLossByCycle": {
+      "labels": ["C1", "C2", "C3", "C4"],
+      "consumption": [100, 200, 150, 300]
+    },
+    "panchnamaBilling": {
+      "labels": ["P1", "P2", "P3"],
+      "consumption": [500, 600, 700]
+    },
+    "theftIntensityByZone": {
+      "labels": ["East", "West", "North", "South"],
+      "consumption": [300, 800, 400, 600]
+    }
+  }
+}
